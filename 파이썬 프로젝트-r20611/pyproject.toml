@@ -1,0 +1,6 @@
+[project]
+name = "gil-chajneun-pandas"
+version = "0.1.0"
+description = "길찾는 판다스 - 청주시 도서관 지도·분석·추천"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "folium>=0.17", "requests>=2.31", "numpy>=1.26", "streamlit>=1.35", "shapely>=2.0"]
